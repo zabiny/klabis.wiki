@@ -1,1 +1,1 @@
-Welcome to the klabis wiki!
+Welcome to the Klabis wiki!
